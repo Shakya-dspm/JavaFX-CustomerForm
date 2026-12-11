@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="357.0" prefWidth="555.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.CustomerTableController">
+    <children>
+        <TableView fx:id="tblcustomer" layoutX="34.0" layoutY="92.0" prefHeight="235.0" prefWidth="488.0">
+            <columns>
+                <TableColumn fx:id="colUsername" prefWidth="242.5" text="Username" />
+                <TableColumn fx:id="colCity" prefWidth="244.5" text="City" />
+            </columns>
+        </TableView>
+        <Label layoutX="189.0" layoutY="28.0" prefHeight="35.0" prefWidth="177.0" text="Customer Table">
+            <font>
+                <Font name="Segoe UI Semibold" size="24.0" />
+            </font>
+        </Label>
+    </children>
+</AnchorPane>
